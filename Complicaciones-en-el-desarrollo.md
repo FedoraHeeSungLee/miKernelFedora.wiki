@@ -1,0 +1,3 @@
+* Apagado: Al intentar apagar la maquina con APM usando ensamblador, despliega un error de ejecucion ya que el apagado debe ejecutarse en modo real. No se a podido resolver el paso de modo protegido a modo real.
+* Reproducir Sonido: El sonido sera reproducido utilizando codigo ensamblador por medio del buzzer que tiene integrada la tarjeta madre. Este se logro con exito en una maquina fisica pero no en una maquina virtualizada, ya que VirtualBox no cuenta con una abstraccion que conecte con el buzzer de la tarjeta madre.
+* Calculadora: Soporta hasta resultados maximos a 4 digitos, esto por la funcion malloc ya que la conversion a mas digitos se complica.
