@@ -1,1 +1,1 @@
-Welcome to the miKernelFedora wiki!
+El kernel miKernelFedora fue desarrollado en arquitectura de 32 bits utilizando codigo ensamblador y c. Este kernel utiliza el metodo de Cross compiler, es decir se compila en otro ambiente para despues poder ser ejecutado directamente.
