@@ -1,6 +1,7 @@
 * types: Declaracion de nuevos tipos de variables.
 * string: 
    * strlength: Retorna la cantidad de caracteres de una cadena.
+   * strEql: compara 2 cadenas y devuelve verdadero si son iguales y falso si son diferentes.
 * system:
    * inportb: Toma un puerto y retorna el valor de el.
    * outportb: Toma un puerto y le asigna un valor dado.
@@ -12,9 +13,10 @@
    * newLineCheck: mueve el cursor al llegar al final del ancho de pantalla, utilizando la funcion scrollup.
    * printch: Imprime el dado caracter en pantalla. Establece los caracteres especiales backspace, tab, \r, \n.
    * printf: utiliza la funcion printch para imprimir una cadena.
+* kb (Keyboard):
+   * readStr: Captura las teclas precionadas, retornan el valor ascii en pantalla y retornan la cadena. Utiliza los puertos 0x64 (verifica el estado del teclado para saber cuando esta precionado) y 0x60 (contiene el valor de la tecla precionada).
 * idt(interrupts descriptor Table)
 * isr
-* kb (Keyboard)
 * util
 * shell
 
