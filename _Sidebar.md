@@ -1,5 +1,6 @@
 ## Fuentes/Creditos
-* [Introduccion](https://github.com/FedoraHeeSungLee/miKernelFedora/wiki)
-* [Aplicaciones Utilizadas](https://github.com/FedoraHeeSungLee/miKernelFedora/wiki/Aplicaciones-Utilizadas)
-* [Complicaciones en el desarrollo](https://github.com/FedoraHeeSungLee/miKernelFedora/wiki/Complicaciones-en-el-desarrollo)
-* [Librerias Incluidas](https://github.com/FedoraHeeSungLee/miKernelFedora/wiki/Librerias-Incluidas)
+* [Canal de YouTube "IKNOW"](https://www.youtube.com/channel/UCofr5KcAmI_CB_tCYpVzZEw)
+* [Canal de YouTube "Write your own operating System"](https://www.youtube.com/channel/UCQdZltW7bh1ta-_nCH7LWYw)
+* [Articulos varios de la pagina "OS Dev"](https://wiki.osdev.org/)
+* [nasm assembly linux timer or sleep "stackoverflow"](https://stackoverflow.com/questions/19580282/nasm-assembly-linux-timer-or-sleep)
+* [PC Speaker "MikeOS"](http://mikeos.sourceforge.net/)
