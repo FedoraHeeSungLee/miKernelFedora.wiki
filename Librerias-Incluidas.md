@@ -25,7 +25,9 @@
 * isr (Interupts Service Routine): Cuando una exepcion no es manejada, el sistema operativo se reinicia. Aqui se manejan as exepciones.
    * isr_install: establece los primeros 32 registros del IDT, los cuales son exepciones.
    * isr#: devuelve un mensaje dependiendo el numero de regitro a donde apunta la exepcion en la IDT.
-* shell
+* shell:
+   * launch_shell: Ejecuta la emulacion del shell o consola.
+   
 
 
 
