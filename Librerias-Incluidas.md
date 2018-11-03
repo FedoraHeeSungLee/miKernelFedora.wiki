@@ -19,9 +19,11 @@
    * memory_copy:Copia el valor de los bytes indicados de una locacion a otra.
    * memory_set: Asigna el valor la cantidad de veces indicada a la locacion indicadal.
    * int_to_ascii: Toma un int y lo conviere en char
+   * set_idt: Devuelve el IDT construido para ser utilizado. Establece la base y el limite para la memoria.
+   * int_to_string:Reversa el orden de los caracteres que se obtienen de int_to_ascii
 * idt(Interrupts Descriptor Table):un arreglo de 256
    * set_idt_gate: Construye la estructura y asigna valores a la IDT
-   * set_idt: devuelve el IDT construido para ser utilizado. Establece la base y el limite para la memoria.
+   * String_to_int: Convierte una cadena a int
 * isr (Interupts Service Routine): Cuando una exepcion no es manejada, el sistema operativo se reinicia. Aqui se manejan as exepciones.
    * isr_install: establece los primeros 32 registros del IDT, los cuales son exepciones.
    * isr#: devuelve un mensaje dependiendo el numero de regitro a donde apunta la exepcion en la IDT.
