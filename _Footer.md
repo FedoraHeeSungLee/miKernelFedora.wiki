@@ -1,0 +1,1 @@
+* [Aplicaciones Utilizadas](https://github.com/FedoraHeeSungLee/miKernelFedora/wiki/Aplicaciones-Utilizadas)
